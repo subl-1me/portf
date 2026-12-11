@@ -1,3 +1,4 @@
-# Portafolio
+# Portafolio / Portfolio
 
-Portafolio sencillo solo vanilla. :}
+Portafolio vanilla donde muestro mi trabajo.
+Vanilla portfolio where i show my work.
